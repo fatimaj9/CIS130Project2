@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ari Patrino — For Philadelphia City Controller</title>
+
+  <!-- Google Fonts: headings + body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="sr-only" href="#main">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="brand" aria-label="Ari Patrino campaign">
+      <div>
+        <h1 class="site-title">Ari Patrino</h1>
+        <p class="site-subtitle">For Philadelphia City Controller</p>
+      </div>
+
+      <!-- Creative emblem (decorative) -->
+      <div aria-hidden="true" title="Campaign emblem">
+        <svg width="64" height="40" viewBox="0 0 64 40" xmlns="http://www.w3.org/2000/svg" role="img" focusable="false">
+          <rect x="0" y="0" width="64" height="40" rx="6" fill="#0a66c2"/>
+          <path d="M8 28 L20 16 L32 28" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+
+    <nav class="skip-nav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#donate">Donate</a>
+      <a href="#volunteer">Volunteer</a>
+    </nav>
+  </header>
+
+  <main id="main" class="container" role="main" aria-labelledby="main-heading">
+    <h2 id="main-heading" class="sr-only">Ari Patrino campaign website</h2>
+
+    <section class="grid" aria-label="Main sections">
+
+      <!-- ABOUT -->
+      <section id="about" class="card about" aria-labelledby="about-heading">
+        <h2 id="about-heading" class="section-heading">About</h2>
+
+        <div class="about-grid">
+          <figure class="candidate-photo">
+            <!-- LOCAL IMAGE PATH (keep this file name when uploading OR move into images/ and update this src) -->
+            <img src="ari.jpg"
+                 alt="Ari Patrino smiling outdoors, wearing a suit and tie"
+                 width="480" height="480" />
+            <figcaption class="sr-only">Ari Patrino, candidate for City Controller</figcaption>
+          </figure>
+
+          <div class="about-text">
+            <p><strong>Name:</strong> Ari Patrino</p>
+            <p><strong>Running for:</strong> City Controller, City of Philadelphia</p>
+            <p><strong>Party:</strong> Republican</p>
+
+            <h3 class="subheading">Short Bio</h3>
+            <p>
+              Ari Patrino is a dedicated public servant and community leader focused on fiscal responsibility,
+              transparency, and accountable government. With years of private-sector financial experience and a
+              passion for public service, Ari will bring pragmatic oversight to City Hall, ensuring taxpayer dollars
+              are used wisely and results are delivered for neighborhoods across Philadelphia.
+            </p>
+
+            <p><em>Platform highlights:</em></p>
+            <ul>
+              <li>Stronger, independent audits of city spending</li>
+              <li>Clear public reporting and open data for residents</li>
+              <li>Protecting essential services while reducing waste</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- DONATION -->
+      <aside id="donate" class="card donate" aria-labelledby="donate-heading">
+        <h2 id="donate-heading" class="section-heading">Donation</h2>
+        <p>
+          Help Ari build a transparent, accountable office. Contributions enable outreach, staffing, and campaign operations.
+        </p>
+
+        <div class="donation-actions" role="group" aria-label="Donation options">
+          <a class="btn btn-primary"
+             href="https://www.phillygop.com/"
+             target="_blank" rel="noopener noreferrer"
+             aria-label="Donate to the Republican Party in Philadelphia (opens new tab)">
+            Donate to Philly GOP
+          </a>
+
+          <a class="btn btn-secondary"
+             href="mailto:contact@aripatrino.example?subject=Donation%20Inquiry"
+             aria-label="Email campaign to inquire about donating">
+            Donate / Contact Campaign
+          </a>
+        </div>
+
+        <p class="donation-note"><small>Note: This is a coursework demo. Real contributions must follow Pennsylvania election law.</small></p>
+      </aside>
+
+      <!-- VOLUNTEER -->
+      <section id="volunteer" class="card volunteer" aria-labelledby="volunteer-heading">
+        <h2 id="volunteer-heading" class="section-heading">Volunteer</h2>
+        <p>Join our team — help with canvassing, phone banking, events, and outreach.</p>
+
+        <form class="volunteer-form" action="#" method="post" aria-describedby="volunteer-note" novalidate>
+          <div class="form-row">
+            <label for="firstName">First name</label>
+            <input id="firstName" name="firstName" type="text" required aria-required="true" autocomplete="given-name" />
+          </div>
+
+          <div class="form-row">
+            <label for="lastName">Last name</label>
+            <input id="lastName" name="lastName" type="text" required aria-required="true" autocomplete="family-name" />
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" required aria-required="true" autocomplete="email" />
+          </div>
+
+          <div class="form-row">
+            <button class="btn btn-primary" type="submit">Sign Up to Volunteer</button>
+          </div>
+
+          <p id="volunteer-note" class="sr-only">Volunteer signup form for the Ari Patrino campaign demo.</p>
+        </form>
+      </section>
+
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p>Paid for by Friends of Ari Patrino (demo).</p>
+      <p>Project &amp; code: <a href="https://fatimaj9.github.io/CIS130Project2/" target="_blank" rel="noopener noreferrer">fatimaj9</a>
+  
+    </div>
+  </footer>
+</body>
+</html>
+
+
